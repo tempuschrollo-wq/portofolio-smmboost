@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mowen.store | Social Media Boost</title>
+  <meta
+    name="description"
+    content="Landing page social media boosting presence dengan layout premium, kontak direct, dan paket Instagram serta TikTok yang sudah disesuaikan."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <style>
+    :root {
+      --bg: #090909;
+      --paper: #141414;
+      --panel: #1b1a18;
+      --panel-strong: #221f1a;
+      --panel-dark: #0c0c0c;
+      --ink: #f5ecd8;
+      --soft: #baab92;
+      --line: rgba(214, 175, 96, 0.2);
+      --line-strong: rgba(226, 186, 106, 0.42);
+      --accent: #d4a24f;
+      --accent-deep: #f0c67e;
+      --accent-soft: rgba(212, 162, 79, 0.14);
+      --icon-bg: linear-gradient(180deg, rgba(212, 162, 79, 0.16), rgba(255, 214, 145, 0.06));
+      --shadow: 0 16px 40px rgba(0, 0, 0, 0.36);
+      --shadow-strong: 0 24px 70px rgba(0, 0, 0, 0.5);
+      --radius-xl: 30px;
+      --radius-lg: 24px;
+      --radius-md: 18px;
+      --radius-sm: 14px;
+      --max-width: 1240px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top center, rgba(212, 162, 79, 0.18), transparent 30%),
+        linear-gradient(180deg, #120f0b 0%, #090909 54%, #0d0b08 100%);
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 214, 145, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 214, 145, 0.05) 1px, transparent 1px);
+      background-size: 32px 32px;
+      mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.38), transparent 88%);
+      pointer-events: none;
+      opacity: 0.22;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(calc(100% - 28px), var(--max-width));
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .site-header {
+      padding: 18px 0;
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(10, 10, 10, 0.84);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .brand-title {
+      font-family: "Instrument Serif", serif;
+      font-size: clamp(1.8rem, 2.8vw, 2.4rem);
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #a99677;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav-link,
+    .chip-link,
+    .action-button,
+    .outline-button {
+      border-radius: 999px;
+      transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+    }
+
+    .nav-link,
+    .chip-link {
+      padding: 10px 14px;
+      font-size: 0.92rem;
+      border: 1px solid var(--line);
+      background: rgba(255, 215, 160, 0.04);
+    }
+
+    .action-button,
+    .outline-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 18px;
+      font-size: 0.94rem;
+      font-weight: 700;
+    }
+
+    .action-button {
+      background: linear-gradient(135deg, #e2b66a, #b68035);
+      color: #120d07;
+      box-shadow: var(--shadow);
+    }
+
+    .outline-button {
+      border: 1px solid var(--line-strong);
+      background: rgba(255, 215, 160, 0.04);
+      color: var(--ink);
+    }
+
+    .nav-link:hover,
+    .chip-link:hover,
+    .action-button:hover,
+    .outline-button:hover {
+      transform: translateY(-2px);
+    }
+
+    .hero {
+      padding: 34px 0 20px;
+    }
+
+    .hero-layout {
+      display: grid;
+      grid-template-columns: 1.2fr 0.95fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .hero-main,
+    .hero-side,
+    .section-shell,
+    .contact-card,
+    .payment-card,
+    .other-platforms {
+      background: rgba(20, 20, 20, 0.92);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-main {
+      padding: clamp(24px, 3vw, 34px);
+      border-radius: var(--radius-xl);
+      display: grid;
+      gap: 22px;
+      background:
+        radial-gradient(circle at top left, rgba(212, 162, 79, 0.16), transparent 30%),
+        linear-gradient(180deg, rgba(32, 28, 21, 0.96), rgba(11, 11, 11, 0.98));
+    }
+
+    .mini-label {
+      display: inline-flex;
+      width: fit-content;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line-strong);
+      background: rgba(255, 215, 160, 0.04);
+      color: var(--accent-deep);
+      font-size: 0.76rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    .hero-heading {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .hero-copy h1 {
+      margin: 0;
+      font-family: "Instrument Serif", serif;
+      font-size: clamp(2.2rem, 4.6vw, 3.8rem);
+      line-height: 0.94;
+      letter-spacing: -0.04em;
+      max-width: 9ch;
+    }
+
+    .hero-copy p {
+      margin: 12px 0 0;
+      max-width: 42ch;
+      color: var(--soft);
+      line-height: 1.65;
+      font-size: 0.92rem;
+    }
+
+    .hero-highlight {
+      padding: 18px;
+      border-radius: 24px;
+      background: linear-gradient(180deg, rgba(24, 24, 24, 0.98), rgba(12, 12, 12, 0.98));
+      border: 1px solid var(--line);
+      display: grid;
+      gap: 12px;
+      min-height: 100%;
+    }
+
+    .hero-highlight strong {
+      font-size: 0.84rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .hero-highlight h2 {
+      margin: 0;
+      font-family: "Instrument Serif", serif;
+      font-size: clamp(1.45rem, 2.3vw, 1.9rem);
+      line-height: 1.02;
+    }
+
+    .hero-highlight p {
+      margin: 0;
+      color: var(--soft);
+      line-height: 1.6;
+      font-size: 0.9rem;
+      max-width: 24ch;
+    }
+
+    .hero-products {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .hero-product {
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: rgba(255, 215, 160, 0.04);
+      border: 1px solid var(--line);
+      min-height: 92px;
+    }
+
+    .hero-product strong {
+      display: block;
+      color: var(--accent);
+      font-size: 0.74rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .hero-product span {
+      display: block;
+      font-family: "Instrument Serif", serif;
+      font-size: 1.4rem;
+      line-height: 0.95;
+    }
+
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .app-card {
+      border-radius: 22px;
+      padding: 14px;
+      background: linear-gradient(180deg, rgba(18, 18, 18, 0.98), rgba(10, 10, 10, 0.98));
+      border: 1px solid var(--line);
+      min-height: 126px;
+      display: grid;
+      gap: 10px;
+      align-content: start;
+    }
+
+    .app-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .app-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--icon-bg);
+      border: 1px solid rgba(154, 106, 47, 0.14);
+      color: var(--accent-deep);
+      flex: 0 0 auto;
+    }
+
+    .app-icon svg {
+      width: 18px;
+      height: 18px;
+      display: block;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .app-top strong {
+      display: block;
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 2px;
+      opacity: 0.82;
+    }
+
+    .app-name {
+      font-family: "Instrument Serif", serif;
+      font-size: 1.22rem;
+      line-height: 0.96;
+    }
+
+    .app-card p {
+      margin: 0;
+      color: var(--soft);
+      font-size: 0.78rem;
+      line-height: 1.4;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .hero-side {
+      padding: 22px;
+      border-radius: var(--radius-xl);
+      display: grid;
+      gap: 16px;
+      background:
+        linear-gradient(180deg, rgba(21, 21, 21, 0.98), rgba(10, 10, 10, 0.98));
+    }
+
+    .side-header {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .side-header h3 {
+      margin: 0;
+      font-family: "Instrument Serif", serif;
+      font-size: 2rem;
+      line-height: 1;
+    }
+
+    .side-header p {
+      margin: 6px 0 0;
+      color: var(--soft);
+      line-height: 1.7;
+      font-size: 0.92rem;
+      max-width: 34ch;
+    }
+
+    .direct-links {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .direct-link {
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: rgba(255, 215, 160, 0.03);
+      border: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .direct-link:hover {
+      border-color: var(--line-strong);
+      box-shadow: var(--shadow);
+    }
+
+    .direct-meta {
+      display: grid;
+      gap: 4px;
+    }
+
+    .direct-meta strong {
+      font-size: 0.82rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .direct-meta span {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .direct-arrow {
+      min-width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--panel-dark);
+      color: #f8e6c2;
+      font-size: 1rem;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .trust-card {
+      padding: 16px;
+      border-radius: 18px;
+      background: rgba(255, 215, 160, 0.03);
+      border: 1px solid var(--line);
+    }
+
+    .trust-card strong {
+      display: block;
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .trust-card p {
+      margin: 0;
+      color: var(--soft);
+      font-size: 0.9rem;
+      line-height: 1.65;
+    }
+
+    .section {
+      padding: 18px 0;
+    }
+
+    .section-shell {
+      border-radius: var(--radius-xl);
+      padding: clamp(20px, 3vw, 30px);
+      background:
+        linear-gradient(180deg, rgba(18, 18, 18, 0.98), rgba(10, 10, 10, 0.98));
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-family: "Instrument Serif", serif;
+      font-size: clamp(2rem, 4.2vw, 3.2rem);
+      line-height: 0.96;
+      letter-spacing: -0.03em;
+    }
+
+    .section-head p {
+      margin: 10px 0 0;
+      max-width: 64ch;
+      color: var(--soft);
+      line-height: 1.75;
+      font-size: 0.95rem;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .price-card {
+      border-radius: 22px;
+      padding: 18px;
+      background: rgba(20, 20, 20, 0.95);
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.24);
+    }
+
+    .price-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .price-card h3 {
+      margin: 0;
+      font-family: "Instrument Serif", serif;
+      font-size: 1.72rem;
+      line-height: 0.96;
+    }
+
+    .platform-tag {
+      padding: 7px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-deep);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 700;
+      border: 1px solid rgba(154, 106, 47, 0.16);
+    }
+
+    .subgroup + .subgroup {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--line);
+    }
+
+    .subgroup-title {
+      margin: 0 0 10px;
+      font-size: 0.76rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .price-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 8px;
+    }
+
+    .price-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+      align-items: center;
+      padding: 9px 11px;
+      border-radius: 13px;
+      background: rgba(255, 215, 160, 0.03);
+      border: 1px solid rgba(204, 178, 142, 0.22);
+      font-size: 0.92rem;
+    }
+
+    .qty {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .price {
+      font-weight: 800;
+      color: var(--accent-deep);
+      letter-spacing: 0.02em;
+    }
+
+    .custom-note {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: var(--accent-soft);
+      color: var(--accent-deep);
+      font-size: 0.88rem;
+      font-weight: 700;
+      border: 1px solid rgba(154, 106, 47, 0.16);
+    }
+
+    .other-platforms {
+      border-radius: var(--radius-xl);
+      padding: 22px;
+      background:
+        linear-gradient(180deg, rgba(18, 18, 18, 0.98), rgba(10, 10, 10, 0.98));
+    }
+
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .platform-item {
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: rgba(255, 215, 160, 0.03);
+      border: 1px solid var(--line);
+      font-weight: 700;
+      color: #dcc8a4;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 66px;
+    }
+
+    .platform-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, var(--accent), var(--accent-deep));
+      flex: 0 0 auto;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .contact-card,
+    .payment-card {
+      border-radius: var(--radius-xl);
+      padding: 22px;
+      background:
+        linear-gradient(180deg, rgba(18, 18, 18, 0.98), rgba(10, 10, 10, 0.98));
+    }
+
+    .contact-card h3,
+    .payment-card h3 {
+      margin: 0;
+      font-family: "Instrument Serif", serif;
+      font-size: 2rem;
+      line-height: 1;
+    }
+
+    .contact-card p,
+    .payment-card p {
+      margin: 10px 0 0;
+      color: var(--soft);
+      line-height: 1.75;
+      font-size: 0.95rem;
+    }
+
+    .button-stack {
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .line-item {
+      display: flex;
+      gap: 12px;
+      align-items: start;
+      padding: 13px 14px;
+      border-radius: 16px;
+      background: rgba(255, 215, 160, 0.03);
+      border: 1px solid var(--line);
+      margin-top: 12px;
+    }
+
+    .line-item strong {
+      min-width: 110px;
+      color: var(--accent);
+      font-size: 0.82rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .footer {
+      padding: 24px 0 40px;
+      text-align: center;
+      color: var(--soft);
+    }
+
+    .watermark,
+    .floating-watermark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #f9f1e7;
+      background: var(--panel-dark);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .watermark {
+      padding: 12px 18px;
+    }
+
+    .footer p {
+      margin: 14px auto 0;
+      max-width: 62ch;
+      line-height: 1.75;
+      font-size: 0.92rem;
+    }
+
+    .floating-watermark {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 4;
+      padding: 11px 14px;
+      box-shadow: var(--shadow-strong);
+    }
+
+    @media (max-width: 1140px) {
+      .hero-layout,
+      .info-grid,
+      .platform-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero-products,
+      .apps-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 920px) {
+      .nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links {
+        justify-content: flex-start;
+      }
+
+      .hero-layout,
+      .hero-heading,
+      .pricing-grid,
+      .info-grid,
+      .platform-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-products {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .trust-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        width: min(calc(100% - 18px), var(--max-width));
+      }
+
+      .site-header {
+        padding: 14px 0;
+      }
+
+      .hero {
+        padding-top: 18px;
+      }
+
+      .hero-main,
+      .hero-side,
+      .section-shell,
+      .other-platforms,
+      .contact-card,
+      .payment-card {
+        border-radius: 22px;
+        padding: 16px;
+      }
+
+      .hero-products,
+      .apps-grid,
+      .trust-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .app-card {
+        min-height: 124px;
+      }
+
+      .price-card {
+        padding: 14px;
+      }
+
+      .price-card h3 {
+        font-size: 1.45rem;
+      }
+
+      .price-row {
+        padding: 8px 10px;
+        font-size: 0.86rem;
+      }
+
+      .subgroup-title {
+        font-size: 0.72rem;
+      }
+
+      .line-item {
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .line-item strong {
+        min-width: 0;
+      }
+
+      .platform-item {
+        min-height: 58px;
+        padding: 14px;
+        font-size: 0.92rem;
+      }
+
+      .floating-watermark {
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Mowen.store">
+        <span class="brand-title">Mowen.store</span>
+        <span class="brand-sub">Social Media Boost Store</span>
+      </a>
+
+      <div class="nav-links">
+        <a class="nav-link" href="#pricing">Paket</a>
+        <a class="nav-link" href="#platforms">Platform</a>
+        <a class="nav-link" href="#contact">Kontak</a>
+        <a class="action-button" href="https://wa.me/6285161795577" target="_blank" rel="noreferrer">Chat WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="hero-main">
+          <span class="mini-label">Premium Social Boost Catalog</span>
+
+          <div class="hero-heading">
+            <div class="hero-copy">
+              <h1>Boost akun kamu. Pilih paket. Order langsung.</h1>
+              <p>Fokus buat closing cepat: lihat layanan, cek harga, klik order.</p>
+            </div>
+
+            <div class="hero-highlight">
+              <strong>Highlight Product</strong>
+              <h2>IG & TikTok Boost</h2>
+              <p>Followers, likes, views, comments.</p>
+            </div>
+          </div>
+
+          <div class="hero-products">
+            <div class="hero-product">
+              <strong>Instagram</strong>
+              <span>Followers</span>
+            </div>
+            <div class="hero-product">
+              <strong>Instagram</strong>
+              <span>Likes & Views</span>
+            </div>
+            <div class="hero-product">
+              <strong>TikTok</strong>
+              <span>Followers</span>
+            </div>
+            <div class="hero-product">
+              <strong>TikTok</strong>
+              <span>Views & Comments</span>
+            </div>
+          </div>
+
+          <div class="apps-grid">
+            <article class="app-card">
+              <div class="app-top">
+                <span class="app-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"></rect><circle cx="12" cy="12" r="3.5"></circle><circle cx="17.2" cy="6.8" r="1"></circle></svg>
+                </span>
+                <div>
+                  <strong>App</strong>
+                  <div class="app-name">Instagram</div>
+                </div>
+              </div>
+              <p>Followers, likes, views, comments.</p>
+            </article>
+
+            <article class="app-card">
+              <div class="app-top">
+                <span class="app-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5c1 2 2.4 3.3 4.5 3.7v3c-1.6 0-3-.5-4.5-1.5v5.7a4.7 4.7 0 1 1-4.7-4.7c.4 0 .8 0 1.2.1v3.1a2 2 0 1 0 1.5 1.9V5z"></path></svg>
+                </span>
+                <div>
+                  <strong>App</strong>
+                  <div class="app-name">TikTok</div>
+                </div>
+              </div>
+              <p>Followers, likes, views, comments.</p>
+            </article>
+
+            <article class="app-card">
+              <div class="app-top">
+                <span class="app-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12s0-3-0.4-4.5a2.3 2.3 0 0 0-1.6-1.6C17.5 5.5 12 5.5 12 5.5s-5.5 0-7 .4a2.3 2.3 0 0 0-1.6 1.6C3 9 3 12 3 12s0 3 .4 4.5a2.3 2.3 0 0 0 1.6 1.6c1.5.4 7 .4 7 .4s5.5 0 7-.4a2.3 2.3 0 0 0 1.6-1.6C21 15 21 12 21 12z"></path><path d="m10 15 5-3-5-3z"></path></svg>
+                </span>
+                <div>
+                  <strong>App</strong>
+                  <div class="app-name">Youtube</div>
+                </div>
+              </div>
+              <p>Ready untuk layanan tambahan.</p>
+            </article>
+
+            <article class="app-card">
+              <div class="app-top">
+                <span class="app-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"></rect><rect x="14" y="4" width="6" height="6" rx="1.5"></rect><rect x="4" y="14" width="6" height="6" rx="1.5"></rect><rect x="14" y="14" width="6" height="6" rx="1.5"></rect></svg>
+                </span>
+                <div>
+                  <strong>App</strong>
+                  <div class="app-name">More Apps</div>
+                </div>
+              </div>
+              <p>Facebook, Spotify, Telegram, Discord, dan lainnya.</p>
+            </article>
+          </div>
+
+          <div class="hero-actions">
+            <a class="action-button" href="https://wa.me/6285161795577" target="_blank" rel="noreferrer">Order Sekarang via WhatsApp</a>
+            <a class="outline-button" href="#pricing">Cek Paket Instagram & TikTok</a>
+          </div>
+        </div>
+
+        <aside class="hero-side">
+          <div class="side-header">
+            <div>
+              <h3>Direct Contact</h3>
+              <p>Semua channel kontak dibikin auto direct supaya buyer tinggal klik dan lanjut order.</p>
+            </div>
+          </div>
+
+          <div class="direct-links">
+            <a class="direct-link" href="https://wa.me/6285161795577" target="_blank" rel="noreferrer" aria-label="WhatsApp 085161795577">
+              <div class="direct-meta">
+                <strong>WhatsApp</strong>
+                <span>085161795577</span>
+              </div>
+              <span class="direct-arrow">GO</span>
+            </a>
+
+            <a class="direct-link" href="https://t.me/mowennnn" target="_blank" rel="noreferrer" aria-label="Telegram mowennnn">
+              <div class="direct-meta">
+                <strong>Telegram</strong>
+                <span>@mowennnn</span>
+              </div>
+              <span class="direct-arrow">GO</span>
+            </a>
+
+            <a class="direct-link" href="https://x.com/kagalito" target="_blank" rel="noreferrer" aria-label="X handle kagalito">
+              <div class="direct-meta">
+                <strong>X Handle</strong>
+                <span>@kagalito</span>
+              </div>
+              <span class="direct-arrow">GO</span>
+            </a>
+          </div>
+
+          <div class="trust-grid">
+            <article class="trust-card">
+              <strong>Payment</strong>
+              <p>Via QRIS dan BCA. Buyer tinggal konfirmasi channel yang dipilih saat checkout.</p>
+            </article>
+            <article class="trust-card">
+              <strong>Process</strong>
+              <p>Tanpa login atau password. Cukup kirim username atau link target.</p>
+            </article>
+            <article class="trust-card">
+              <strong>Privacy</strong>
+              <p>Privasi buyer aman dan alur order dibuat singkat supaya cepat diproses.</p>
+            </article>
+            <article class="trust-card">
+              <strong>Custom</strong>
+              <p>Bisa request custom komen atau konsultasi jumlah yang paling cocok.</p>
+            </article>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container section-shell">
+        <div class="section-head">
+          <div>
+            <h2>Price list yang lebih rapat dan enak dibaca</h2>
+            <p>
+              Semua angka di bawah sudah dihitung ulang memakai rule kamu: potong 1K untuk harga di bawah 30K, potong 5K untuk harga di bawah 50K,
+              dan potong 10K untuk harga di bawah 150K.
+            </p>
+          </div>
+        </div>
+        <div class="pricing-grid" id="pricingGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="platforms">
+      <div class="container other-platforms">
+        <div class="section-head">
+          <div>
+            <h2>Layanan lain yang tersedia</h2>
+            <p>
+              Selain fokus utama Instagram dan TikTok, katalog ini juga bisa dikembangkan untuk platform lain seperti yang ada di referensi kamu.
+            </p>
+          </div>
+        </div>
+
+        <div class="platform-grid">
+          <div class="platform-item"><span class="platform-dot"></span>Instagram</div>
+          <div class="platform-item"><span class="platform-dot"></span>Facebook</div>
+          <div class="platform-item"><span class="platform-dot"></span>Youtube</div>
+          <div class="platform-item"><span class="platform-dot"></span>X (Twitter)</div>
+          <div class="platform-item"><span class="platform-dot"></span>Spotify</div>
+          <div class="platform-item"><span class="platform-dot"></span>TikTok</div>
+          <div class="platform-item"><span class="platform-dot"></span>LinkedIn</div>
+          <div class="platform-item"><span class="platform-dot"></span>Google</div>
+          <div class="platform-item"><span class="platform-dot"></span>Telegram</div>
+          <div class="platform-item"><span class="platform-dot"></span>Discord</div>
+          <div class="platform-item"><span class="platform-dot"></span>Snapchat</div>
+          <div class="platform-item"><span class="platform-dot"></span>Twitch</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container info-grid">
+        <article class="contact-card">
+          <h3>Order & Contact</h3>
+          <p>Pilih channel yang paling nyaman. Semua dibuat langsung mengarah ke tujuan supaya flow order lebih cepat.</p>
+
+          <div class="button-stack">
+            <a class="action-button" href="https://wa.me/6285161795577" target="_blank" rel="noreferrer">Order via WhatsApp</a>
+            <a class="outline-button" href="https://t.me/mowennnn" target="_blank" rel="noreferrer">Open Telegram</a>
+            <a class="outline-button" href="https://x.com/kagalito" target="_blank" rel="noreferrer">Visit X @kagalito</a>
+          </div>
+
+        </article>
+
+        <article class="payment-card">
+          <h3>Payment & Flow</h3>
+          <p>Bagian ini dirapikan supaya buyer langsung paham cara order tanpa harus nanya langkah dasar berulang kali.</p>
+
+          <div class="line-item">
+            <strong>Pembayaran</strong>
+            <span>QRIS dan BCA tersedia untuk checkout.</span>
+          </div>
+          <div class="line-item">
+            <strong>Langkah 1</strong>
+            <span>Pilih paket dan jumlah yang kamu mau dari daftar harga.</span>
+          </div>
+          <div class="line-item">
+            <strong>Langkah 2</strong>
+            <span>Kirim username atau link target tanpa perlu login akun.</span>
+          </div>
+          <div class="line-item">
+            <strong>Langkah 3</strong>
+            <span>Konfirmasi pembayaran lalu order diproses.</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer container">
+    <div class="watermark">Powered by Byra.store</div>
+    <p>
+      Demo catalog social media boosting presence dengan fokus pada struktur jualan, direct action, dan presentasi paket yang lebih clean.
+    </p>
+  </footer>
+
+  <div class="floating-watermark">Powered by Byra.store</div>
+
+  <script>
+    const priceData = [
+      {
+        title: "Foll IG",
+        platform: "Instagram",
+        groups: [
+          {
+            title: "Followers Bule Garansi",
+            items: [
+              ["100 F", 8],
+              ["200 F", 15],
+              ["300 F", 20],
+              ["500 F", 30],
+              ["1000 F", 40]
+            ]
+          },
+          {
+            title: "Followers Indo Non-Gar",
+            items: [
+              ["100 F", 15],
+              ["200 F", 24],
+              ["300 F", 35],
+              ["500 F", 50],
+              ["1000 F", 95]
+            ]
+          }
+        ]
+      },
+      {
+        title: "Likes IG",
+        platform: "Instagram",
+        groups: [
+          {
+            title: "Likes Reels / Post Bule Garansi",
+            items: [
+              ["100 L", 3],
+              ["200 L", 6],
+              ["300 L", 8],
+              ["500 L", 12],
+              ["1000 L", 17]
+            ]
+          },
+          {
+            title: "Likes Reels / Post Indo Garansi",
+            items: [
+              ["100 L", 7],
+              ["200 L", 14],
+              ["300 L", 20],
+              ["500 L", 30],
+              ["1000 L", 45]
+            ]
+          }
+        ]
+      },
+      {
+        title: "Views IG",
+        platform: "Instagram",
+        groups: [
+          {
+            title: "Views IG Reels Permanen",
+            items: [
+              ["1000 V", 3],
+              ["2000 V", 6],
+              ["3000 V", 8],
+              ["5000 V", 12],
+              ["10000 V", 20],
+              ["15000 V", 40],
+              ["20000 V", 50],
+              ["30000 V", 60],
+              ["40000 V", 70],
+              ["50000 V", 80],
+              ["75000 V", 100],
+              ["100000 V", 120]
+            ]
+          }
+        ]
+      },
+      {
+        title: "Komen IG",
+        platform: "Instagram",
+        groups: [
+          {
+            title: "Comment Real Indonesia Buzzer",
+            items: [
+              ["10 Komen", 20],
+              ["20 Komen", 35],
+              ["30 Komen", 50],
+              ["40 Komen", 65],
+              ["50 Komen", 80],
+              ["60 Komen", 90],
+              ["70 Komen", 95],
+              ["80 Komen", 100],
+              ["90 Komen", 105],
+              ["100 Komen", 110]
+            ]
+          }
+        ],
+        note: "Bisa request dan custom komen."
+      },
+      {
+        title: "Foll TT",
+        platform: "TikTok",
+        groups: [
+          {
+            title: "Followers Mix Bule Non Garansi",
+            items: [
+              ["100 F", 7],
+              ["200 F", 14],
+              ["300 F", 20],
+              ["500 F", 30],
+              ["1000 F", 39]
+            ]
+          },
+          {
+            title: "Followers Mix Garansi",
+            items: [
+              ["100 F", 10],
+              ["200 F", 20],
+              ["300 F", 28],
+              ["500 F", 40],
+              ["1000 F", 55]
+            ]
+          }
+        ]
+      },
+      {
+        title: "Likes TT",
+        platform: "TikTok",
+        groups: [
+          {
+            title: "Likes VT / Post Bule Garansi",
+            items: [
+              ["100 L", 3],
+              ["200 L", 6],
+              ["300 L", 8],
+              ["500 L", 11],
+              ["1000 L", 15]
+            ]
+          },
+          {
+            title: "Likes VT / Post Indo Garansi",
+            items: [
+              ["100 L", 10],
+              ["200 L", 20],
+              ["300 L", 29],
+              ["500 L", 45],
+              ["1000 L", 65]
+            ]
+          }
+        ]
+      },
+      {
+        title: "Views TT",
+        platform: "TikTok",
+        groups: [
+          {
+            title: "Views VT High Quality Garansi",
+            items: [
+              ["1000 V", 3],
+              ["2000 V", 6],
+              ["3000 V", 9],
+              ["5000 V", 13],
+              ["10000 V", 22],
+              ["15000 V", 32],
+              ["20000 V", 40],
+              ["30000 V", 60],
+              ["40000 V", 75],
+              ["50000 V", 90],
+              ["75000 V", 100],
+              ["100000 V", 120]
+            ]
+          }
+        ]
+      },
+      {
+        title: "Komen TT",
+        platform: "TikTok",
+        groups: [
+          {
+            title: "Comment Real Indonesia Buzzer",
+            items: [
+              ["10 Komen", 20],
+              ["20 Komen", 35],
+              ["30 Komen", 50],
+              ["40 Komen", 65],
+              ["50 Komen", 80],
+              ["60 Komen", 90],
+              ["70 Komen", 95],
+              ["80 Komen", 100],
+              ["90 Komen", 105],
+              ["100 Komen", 110]
+            ]
+          }
+        ],
+        note: "Bisa request dan custom komen."
+      }
+    ];
+
+    function adjustPrice(price) {
+      if (price < 30) return price - 1;
+      if (price < 50) return price - 5;
+      if (price < 150) return price - 10;
+      return price;
+    }
+
+    function formatPrice(price) {
+      return `${price}K`;
+    }
+
+    function renderPricing() {
+      const pricingGrid = document.getElementById("pricingGrid");
+
+      priceData.forEach((card) => {
+        const cardElement = document.createElement("article");
+        cardElement.className = "price-card";
+
+        const groupsMarkup = card.groups.map((group) => {
+          const itemsMarkup = group.items.map(([qty, price]) => `
+            <li class="price-row">
+              <span class="qty">${qty}</span>
+              <span class="price">${formatPrice(adjustPrice(price))}</span>
+            </li>
+          `).join("");
+
+          return `
+            <section class="subgroup">
+              <h4 class="subgroup-title">${group.title}</h4>
+              <ul class="price-list">${itemsMarkup}</ul>
+            </section>
+          `;
+        }).join("");
+
+        const noteMarkup = card.note ? `<div class="custom-note">${card.note}</div>` : "";
+
+        cardElement.innerHTML = `
+          <div class="price-card-header">
+            <h3>${card.title}</h3>
+            <span class="platform-tag">${card.platform}</span>
+          </div>
+          ${groupsMarkup}
+          ${noteMarkup}
+        `;
+
+        pricingGrid.appendChild(cardElement);
+      });
+    }
+
+    renderPricing();
+  </script>
+</body>
+</html>
